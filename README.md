@@ -18,7 +18,15 @@ A single-player roguelite for Windows. Early beta.</p>
 2. Right-click it, choose **Extract All**, and put it anywhere you like.
 3. Open the folder and run **ScorchTheBlack.exe**.
 
-The game isn't signed yet, so Windows may say it doesn't know the publisher. If you're happy to run it, choose **More info**, then **Run anyway**. On PCs with Smart App Control switched on, Windows may block it completely.
+## Why Windows warns you
+
+The game is still in development, so we aren't signing it yet. A signature is how Windows knows who made a program. Without one, it says it doesn't know the publisher.
+
+- **To run it:** if you're happy to go ahead, choose **More info**, then **Run anyway**.
+- **Smart App Control:** if it is on, Windows may block the game completely. Please leave it on, and wait for a signed version.
+- **Only download it from this page.** To check your copy is ours, open PowerShell in the folder with the zip and run `Get-FileHash ScorchTheBlack-0.9-beta-Windows.zip`. It should match the SHA-256 in the [release notes](../../releases/latest).
+
+## If files are missing
 
 If it complains about missing files from Microsoft, run the installer in `Engine\Extras\Redist\en-us` once.
 
